@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio • Your Name</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav">
+            <div class="brand">
+                <span class="logo" aria-hidden="true"></span>
+                <span>ANANYA JHA</span>
+            </div>
+            <nav aria-label="Primary">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="home" class="container section hero">
+        <div class="hero-left">
+            <span class="eyebrow">Hello, I'm</span>
+            <h1><span class="highlight">Ananya jha</span> — a Frontend / Web Developer</h1>
+            <p class="subtitle">I build fast, responsive, and accessible web interfaces using HTML, CSS (Flexbox/Grid),
+                and JavaScript. This page is built mobile‑first with media queries, transitions, and a keyframe
+                animation.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#projects">View Projects</a>
+                <a class="btn" href="#contact">Contact Me</a>
+                <span class="tag">#Responsive #Flexbox #Grid</span>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="avatar card" aria-hidden="true"></div>
+        </div>
+    </main>
+
+
+    <section id="about" class="section">
+        <div class="container about">
+            <h2>About</h2>
+            <p class="muted">I am a student developer focused on creating clean UI and smooth UX. I love working with
+                modern CSS — Flexbox, Grid, transitions, and animations — to craft responsive layouts that look great on
+                any screen size.</p>
+        </div>
+    </section>
+
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="grid skills">
+                <div class="card skill"><span>🧱</span><strong>HTML5</strong><small class="muted">Semantic,
+                        Accessible</small></div>
+                <div class="card skill"><span>🎨</span><strong>CSS3</strong><small class="muted">Flexbox, Grid</small>
+                </div>
+                <div class="card skill"><span>⚡</span><strong>JavaScript</strong><small class="muted">ES6 Basics</small>
+                </div>
+                <div class="card skill"><span>📱</span><strong>Responsive</strong><small
+                        class="muted">Mobile‑first</small></div>
+                <div class="card skill"><span>✨</span><strong>Animations</strong><small class="muted">Keyframes,
+                        Transitions</small></div>
+                <div class="card skill"><span>🧩</span><strong>Git/GitHub</strong><small class="muted">Version
+                        Control</small></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="grid projects">
+                <article class="card project">
+                    <div class="thumb"></div>
+                    <div class="content">
+                        <h3>Responsive Landing Page</h3>
+                        <p class="muted">Built with Flexbox and Grid, featuring smooth hover effects and semantic HTML.
+                        </p>
+                        <div class="meta"><span class="tag">HTML</span><span class="tag">CSS</span></div>
+                    </div>
+                </article>
+                <article class="card project">
+                    <div class="thumb"></div>
+                    <div class="content">
+                        <h3>Portfolio v1</h3>
+                        <p class="muted">Mobile-first layout with keyframe animations and accessible components.</p>
+                        <div class="meta"><span class="tag">Responsive</span><span class="tag">A11y</span></div>
+                    </div>
+                </article>
+                <article class="card project">
+                    <div class="thumb"></div>
+                    <div class="content">
+                        <h3>Components Kit</h3>
+                        <p class="muted">Buttons, cards, and forms with consistent spacing and typography.</p>
+                        <div class="meta"><span class="tag">UI</span><span class="tag">Design</span></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact</h2>
+            <div class="grid contact-grid">
+                <form class="card form-card" aria-label="Contact form">
+                    <label>
+                        <span>Name</span>
+                        <input type="text" name="name" placeholder="Your name" required />
+                    </label>
+                    <label>
+                        <span>Email</span>
+                        <input type="email" name="email" placeholder="name@example.com" required />
+                    </label>
+                    <label>
+                        <span>Message</span>
+                        <textarea name="message" placeholder="Write your message..." required></textarea>
+                    </label>
+                    <button class="btn btn-primary" type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container foot">
+            <span>© <span id="year"></span> Your Name. All rights reserved.</span>
+            <div class="footer-links">
+                <a class="tag" href="#home">Top ↑</a>
+                <a class="tag" href="https://github.com/Tanujtiwarix/web-dev1.git/" target="_blank" rel="noopener">GitHub</a>
+                <a class="tag" href="mailto:hello@example.com">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
